@@ -1,0 +1,36 @@
+<resources>
+    <string name="app_name">UTEQ Informa</string>
+    <string name="portal_titulo">Portal Informativo</string>
+    <string name="portal_subtitulo">Universidad Técnica Estatal de Quevedo</string>
+    <string name="portal_explora">Explora</string>
+    <string name="portal_frase">Mantente al día con la vida académica, los resúmenes semanales y la revista de tu universidad.</string>
+
+    <string name="menu_noticias">Noticias UTEQ</string>
+    <string name="menu_noticias_desc">Las 10 noticias institucionales más recientes</string>
+    <string name="menu_videos">Resúmenes semanales</string>
+    <string name="menu_videos_desc">Los 10 últimos videos de UTEQ Noticias</string>
+    <string name="menu_revistas">Revista Mensual UTEQ</string>
+    <string name="menu_revistas_desc">Las 10 ediciones más recientes</string>
+
+    <string name="sub_noticias">Actualidad institucional</string>
+    <string name="sub_videos">UTEQ Noticias en YouTube</string>
+    <string name="sub_revistas">Ediciones mensuales</string>
+
+    <string name="publicada_el">Publicada el %1$s</string>
+    <string name="publicado_el">Publicado el %1$s</string>
+    <string name="anio_mes">Año: %1$d · Mes %2$d</string>
+    <string name="edicion">EDICIÓN</string>
+    <string name="leer_noticia">Leer noticia completa</string>
+    <string name="ver_video">Ver en YouTube</string>
+    <string name="leer_revista">Leer revista</string>
+    <string name="volver">Volver</string>
+    <string name="pie">Universidad Técnica Estatal de Quevedo · 2026</string>
+    <string name="sin_registros">No hay registros para mostrar.</string>
+    <string name="error_carga">No se pudieron cargar los datos.</string>
+
+    <string-array name="meses">
+        <item>Enero</item><item>Febrero</item><item>Marzo</item><item>Abril</item>
+        <item>Mayo</item><item>Junio</item><item>Julio</item><item>Agosto</item>
+        <item>Septiembre</item><item>Octubre</item><item>Noviembre</item><item>Diciembre</item>
+    </string-array>
+</resources>

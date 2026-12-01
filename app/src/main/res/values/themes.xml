@@ -1,0 +1,60 @@
+<resources>
+    <style name="Base.Theme.AppSupabaseIS2026_2" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/uteq_verde</item>
+        <item name="colorOnPrimary">@android:color/white</item>
+        <item name="colorPrimaryContainer">@color/uteq_verde_suave</item>
+        <item name="colorOnPrimaryContainer">@color/uteq_verde_oscuro</item>
+        <item name="colorSecondary">@color/uteq_amarillo</item>
+        <item name="android:windowBackground">@color/uteq_fondo</item>
+        <!-- La cabecera verde queda detrás de la barra de estado: iconos claros. -->
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+
+    <style name="Theme.AppSupabaseIS2026_2" parent="Base.Theme.AppSupabaseIS2026_2" />
+
+    <!-- Títulos con letra serif para un tono académico. -->
+    <style name="TituloAcademico">
+        <item name="android:fontFamily">serif</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/uteq_titulo</item>
+    </style>
+
+    <!-- Etiqueta tipo "chip" (categoría, fecha). -->
+    <style name="Etiqueta">
+        <item name="android:background">@drawable/bg_etiqueta</item>
+        <item name="android:paddingStart">10dp</item>
+        <item name="android:paddingEnd">10dp</item>
+        <item name="android:paddingTop">4dp</item>
+        <item name="android:paddingBottom">4dp</item>
+        <item name="android:textSize">12sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/uteq_verde_oscuro</item>
+        <item name="android:gravity">center_vertical</item>
+        <item name="android:drawablePadding">6dp</item>
+    </style>
+
+    <!-- URL visible debajo del botón, también se puede tocar. -->
+    <style name="TextoEnlace">
+        <item name="android:textColor">@color/uteq_texto_suave</item>
+        <item name="android:textSize">11sp</item>
+        <item name="android:maxLines">2</item>
+        <item name="android:ellipsize">end</item>
+        <item name="android:background">?attr/selectableItemBackground</item>
+        <item name="android:paddingTop">4dp</item>
+        <item name="android:paddingBottom">2dp</item>
+    </style>
+
+    <style name="BotonAccion" parent="Widget.Material3.Button.TonalButton">
+        <item name="backgroundTint">@color/uteq_verde_suave</item>
+        <item name="android:textColor">@color/uteq_verde_oscuro</item>
+        <item name="iconTint">@color/uteq_verde_oscuro</item>
+        <item name="android:textStyle">bold</item>
+        <item name="cornerRadius">12dp</item>
+    </style>
+
+    <style name="TarjetaItem" parent="Widget.Material3.CardView.Outlined">
+        <item name="cardBackgroundColor">@android:color/white</item>
+        <item name="strokeColor">@color/uteq_divisor</item>
+        <item name="cardCornerRadius">18dp</item>
+    </style>
+</resources>

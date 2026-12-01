@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Paleta institucional UTEQ con estilo educativo. -->
+<resources>
+    <color name="uteq_verde">#1B7505</color>
+    <color name="uteq_verde_oscuro">#0E4A02</color>
+    <color name="uteq_verde_claro">#3E9B2A</color>
+    <color name="uteq_verde_suave">#E6F2E1</color>
+    <color name="uteq_verde_borde">#CFE3C7</color>
+    <color name="uteq_amarillo">#E8A317</color>
+    <color name="uteq_amarillo_suave">#FFF3D6</color>
+    <color name="uteq_fondo">#F4F7F1</color>
+    <color name="uteq_divisor">#E2E8DE</color>
+    <color name="uteq_titulo">#1F2A1C</color>
+    <color name="uteq_texto">#5B6658</color>
+    <color name="uteq_texto_suave">#8A9487</color>
+    <color name="uteq_blanco_70">#B3FFFFFF</color>
+    <color name="youtube_rojo">#FF0000</color>
+    <color name="gris_cargando">#E3E8DF</color>
+</resources>
