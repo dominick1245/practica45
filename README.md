@@ -22,3 +22,4 @@ Intents para abrir los enlaces en el navegador o en YouTube.
    ```
 
 3. Abrir en Android Studio y ejecutar.
+<img width="552" height="116" alt="image" src="https://github.com/user-attachments/assets/dd92714e-727c-4b41-b063-cc4bc722ec4a" />
